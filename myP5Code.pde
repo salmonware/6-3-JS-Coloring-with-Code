@@ -16,7 +16,7 @@ void draw(){
   rect(0, 300, 400, 100);  
 
   // The sun
-  ellipse(80, 64, 100, 100);  
+  triangle(-20, 25, 8, -30, 36, 25);
 
   // The snowman
   ellipse(200, 300, 150, 150);
